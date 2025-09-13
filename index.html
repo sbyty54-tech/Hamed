@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>م.حامد سمير - الموقع الشخصي</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      direction: rtl;
+      background-color: #111827;
+      color: #e5e7eb;
+      scroll-behavior: smooth;
+      line-height: 1.8;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      text-align: center;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1f2937, #111827);
+      color: white;
+      padding: 100px 0 60px;
+      border-radius: 0 0 40px 40px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+    }
+
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 4px solid white;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      transition: transform 0.4s ease;
+    }
+    .profile-img:hover { transform: scale(1.1) rotate(4deg); }
+
+    .job-title {
+      font-size: 18px;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      background: rgba(31, 41, 55, 0.95);
+      backdrop-filter: blur(15px);
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.5);
+      z-index: 10;
+    }
+    nav a {
+      color: #e5e7eb;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+    nav a:hover { color: #22c55e; transform: translateY(-3px); }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      font-size: 26px;
+      color: #22c55e;
+      margin-bottom: 25px;
+      border-right: 6px solid #16a34a;
+      padding-right: 12px;
+      text-align: right;
+    }
+
+    /* ===== Portfolio ===== */
+    .portfolio-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 20px;
+    }
+    .work {
+      position: relative;
+      overflow: hidden;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+      transition: transform 0.4s ease;
+    }
+    .work img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+    .work:hover img { transform: scale(1.1); }
+    .work .overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(34,197,94,0.9), rgba(21,128,61,0.9));
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      transition: 0.4s ease;
+      padding: 20px;
+      text-align: center;
+    }
+    .work:hover .overlay { opacity: 1; }
+    .overlay h3 { margin: 10px 0; font-size: 20px; }
+    .overlay p { font-size: 14px; margin-bottom: 15px; }
+    .overlay a {
+      padding: 10px 20px;
+      background: #fff;
+      color: #16a34a;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .overlay a:hover { background: #d1fae5; }
+
+    footer {
+      background: #0f172a;
+      text-align: center;
+      padding: 20px;
+      color: #9ca3af;
+      font-size: 14px;
+      margin-top: 40px;
+      border-top: 3px solid #22c55e;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <div class="container">
+      <img src="https://i.ibb.co/dss9dGtV/IMG-20250910-WA0009.jpg" alt="" class="profile-img" />
+      <h1>م.حامد سمير</h1>
+      <p class="job-title">مبرمج | مصمم | مطور ويب | مهندس شبكات</p>
+    </div>
+  </header>
+
+  <!-- ===== Navbar ===== -->
+  <nav>
+    <a href="#about">من انا ؟</a>
+    <a href="#services">خدماتي </a>
+    <a href="#portfolio">أعمالي</a>
+    <a href="#contact">تواصل معي </a>
+  </nav>
+
+  <!-- ===== About ===== -->
+  <section id="about">
+    <h2><i class="fas fa-user"></i> من انا ؟</h2>
+    <p>
+       مبرمج ومصمم ومطور ويب ومهندس شبكات.  
+      شغوفي وايضا ابتكار حلول تقنية احترافية تساعد الأفراد والشركات على بناء حضور رقمي قوي وفعّال.  
+      أركز دائمًا على الجمع بين التصميم الجذاب والكفاءة العالية لتقديم أعمال تواكب التطور السريع في عالم التقنيه
+    </p>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section id="services">
+    <h2><i class="fas fa-cogs"></i> خدماتي</h2>
+    <ul>
+      <li><i class="fas fa-code"></i> تطوير مواقع إلكترونية متكاملة</li>
+      <li><i class="fas fa-paint-brush"></i> تصميم واجهات المستخدم وتجربة المستخدم (UI/UX)</li>
+      <li><i class="fas fa-laptop-code"></i> برمجة تطبيقات ويب مخصصة</li>
+      <li><i class="fas fa-network-wired"></i> خدمات شبكات وسيرفرات</li>
+      <li><i class="fas fa-lightbulb"></i> استشارات تقنية وتطوير أعمال</li>
+    </ul>
+  </section>
+
+  <!-- ===== Portfolio ===== -->
+  <section id="portfolio">
+    <h2><i class="fas fa-briefcase"></i>اعمالي</h2>
+    <div class="portfolio-gallery">
+
+      <div class="work">
+        <img src="https://i.ibb.co/bjRTcwGH/image.webp" alt="برمج">
+        <div class="overlay">
+          <h3>برمج</h3>
+          <p>دورات ومعسكرات برمج الاحترافية لتعلم البرمجة.</p>
+          <a href="https://www.barmej.com/" target="_blank">مشاهدة</a>
+        </div>
+      </div>
+
+      <div class="work">
+        <img src="https://i.ibb.co/ksVyRZMC/image-1-4.png" alt="هرمش">
+        <div class="overlay">
+          <h3>هرمش</h3>
+          <p>موقع مجاني لتعلم علوم الكمبيوتر والبرمجة بشكل مبسط.</p>
+          <a href="https://harmash.com/" target="_blank">مشاهدة</a>
+        </div>
+      </div>
+
+      <div class="work">
+        <img src="https://i.ibb.co/B2TPDbBy/sddefault.jpg" alt="IT Legend">
+        <div class="overlay">
+          <h3>IT legend</h3>
+          <p>منصة ممتعة لتعلم البرمجة بسهولة وبدون ملل.</p>
+          <a href="https://itlegend.net/" target="_blank">مشاهدة</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact">
+    <h2><i class="fas fa-envelope"></i> تواصل معي</h2>
+    <p>📞 الهاتف: <a href="tel:+967774284681">+967 774 284 681</a></p>
+    <div>
+      <a href="https://wa.me/967774284681" target="_blank"><i class="fab fa-whatsapp"></i> واتساب</a> |
+      <a href="https://facebook.com/حامد سمير العبسي" target="_blank"><i class="fab fa-facebook"></i> فيسبوك</a> |
+      <a href="https://instagram.com/h.d7l" target="_blank"><i class="fab fa-instagram"></i> إنستغرام</a>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    © 2025 جميع الحقوق محفوظة - حامد سمير
+  </footer>
+
+</body>
+</html>
